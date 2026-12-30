@@ -1,16 +1,38 @@
-## Hi there 👋
+# Toraj Mohseni
 
-<!--
-**ersan0874/ersan0874** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Manager & Product Builder — I build and ship software products end to end: software, games and media.
 
-Here are some ideas to get you started:
+🌐 [torajmohseni.ir](https://torajmohseni.ir) · 💼 [LinkedIn](https://www.linkedin.com/in/toraj-mohseni/) · 📸 [Instagram](https://www.instagram.com/torajmohseni.ir/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+### Zirnevis (zizi-ai.ir) — Persian auto-subtitles
+Upload a video, get accurate Persian subtitles. Accounts, plans, online payments, support panel.
+**Stack:** Next.js · Node.js · Whisper / TinyASR · PostgreSQL
+
+### ProjeBan — project & content manager
+Persian project/task manager with Instagram scheduling, DM/comment handling and a built-in MCP server for AI agents.
+**Stack:** Android · Node.js · MCP
+
+### Seritamed / Medopy — clinic operations panel
+Full operations panel for a medical clinic: patient records, payments, finance approval, support bots, role-based access.
+**Stack:** Next.js · NestJS · PostgreSQL · Docker
+
+### drlashkar.ir — dental clinic booking site
+Online booking with deposits, secretary calendar, SEO and content system.
+**Stack:** Next.js · PostgreSQL
+
+### T.Plays — game store & licensing
+Game catalog, store, payment gateway and license panel.
+**Stack:** Next.js · Node.js
+
+### Central payment panel
+Routes card-to-card payments from multiple sites to the owning site automatically.
+**Stack:** Node.js
+
+## Open source
+- [projeban-releases](https://github.com/ersan0874/projeban-releases)
+- [jalali-calendar-switch-odoo18](https://github.com/ersan0874/jalali-calendar-switch-odoo18)
+- [DangDong](https://github.com/ersan0874/DangDong)
+
+📫 mohseni.toraj.dev@gmail.com

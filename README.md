@@ -6,7 +6,7 @@ Technical Manager & Product Builder — I build and ship software products end t
 
 ## Featured work
 
-### Zirnevis (zizi-ai.ir) — Persian auto-subtitles
+### [Zirnevis](https://github.com/ersan0874/zizi-ai) ([zizi-ai.ir](https://zizi-ai.ir)) — Persian auto-subtitles
 Upload a video, get accurate Persian subtitles. Accounts, plans, online payments, support panel.
 **Stack:** Next.js · Node.js · Whisper / TinyASR · PostgreSQL
 

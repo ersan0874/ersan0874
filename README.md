@@ -14,7 +14,7 @@ Upload a video, get accurate Persian subtitles. Accounts, plans, online payments
 Persian project/task manager with Instagram scheduling, DM/comment handling and a built-in MCP server for AI agents.
 **Stack:** Android · Node.js · MCP
 
-### Seritamed / Medopy — clinic operations panel
+### [اپ سازمانی مدیریت شرکت](https://github.com/ersan0874/enterprise-management-app-showcase) — enterprise management app
 Full operations panel for a medical clinic: patient records, payments, finance approval, support bots, role-based access.
 **Stack:** Next.js · NestJS · PostgreSQL · Docker
 
